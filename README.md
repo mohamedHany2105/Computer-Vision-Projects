@@ -22,7 +22,7 @@ Computer-Vision-Projects/
 
 | Tier | Project | Notebook | Sample Input | Status |
 | :--- | :--- | :--- | :--- | :--- |
-| Tier 1 | 01 — Document & ID Scanner | `tier1_foundational/01_Document_ID_Scanner.ipynb` | — | Placeholder in source repo |
+| Tier 1 | 01 — Document & ID Scanner | `tier1_foundational/01_Document_ID_Scanner.ipynb` | `sample_inputs/01_document_id_scan.png` | Complete |
 | Tier 1 | 02 — Ring-Road Lane & Vehicle-Edge Detector | `tier1_foundational/02_Ring_Road_Lane_Vehicle_Edge_Detector_COMPLETE.ipynb` | `sample_inputs/02_lane_road.png` | Complete |
 | Tier 1 | 03 — Landmark & Campus Panorama Stitcher | `tier1_foundational/03_Landmark_Campus_Panorama_Stitcher_COMPLETE.ipynb` | `sample_inputs/03_panorama_left.png`, `03_panorama_right.png` | Complete |
 | Tier 1 | 04 — Egyptian Currency Coin Counter & Sorter | `tier1_foundational/04_Egyptian_Currency_Coin_Counter_Sorter_COMPLETE.ipynb` | `sample_inputs/04_egyptian_coins.png` | Complete |
@@ -38,7 +38,32 @@ Computer-Vision-Projects/
 
 ## Result Highlights
 
-12 of 13 notebooks contain complete, runnable pipelines spanning classical edge/Hough detection, SIFT/RANSAC homography stitching, background subtraction, photogrammetric sizing, ISP-style CLAHE enhancement, and transfer-learned CNN classifiers with quantitative evaluation metrics. *(Note: `01_Document_ID_Scanner.ipynb` was a 13-byte placeholder in the source repository.)*
+All 13 portfolio notebooks contain runnable pipelines spanning homography document rectification, classical edge/Hough detection, SIFT/RANSAC homography stitching, background subtraction, photogrammetric sizing, ISP-style CLAHE enhancement, and transfer-learned CNN classifiers.
+
+![Document scanner before-and-after result](sample_inputs/01_document_id_result.png)
+
+## Key Results
+
+| Project | Demonstration metric |
+| :--- | :--- |
+| 01 — Document/ID scanner | 4-corner contour detection + perspective rectification |
+| 02 — Lane/vehicle-edge detector | Temporal Hough-style lane overlay |
+| 03 — Panorama stitcher | SIFT/RANSAC homography inlier visualization |
+| 04 — Coin counter | Hough-circle radius-to-denomination mapping |
+| 05 — Bubble-sheet grader | Answer-key score and item-level grading |
+| 07 — Parking occupancy | MOG2/edge-density per-bay occupancy |
+| 08 — Produce sizer | Calibration-plane measurements in millimeters |
+| 09 — ID rectifier | Perspective correction + CLAHE enhancement |
+| 13 — Leaf classifier | Train/validation/test CNN evaluation |
+| 14 — Arabic OCR | Character classifier test metrics |
+| 15 — Deepfake detector | Binary real/fake frame classifier |
+| 16 — Vehicle counter | MOG2 vehicle count and class estimates |
+| 18 — Medical screening | Sensitivity, specificity, and test accuracy |
+
+## Privacy and Reproducibility
+
+- Synthetic verification images are included under `sample_inputs/`; no personal or medical data is required.
+- Do not commit API keys, passwords, datasets, model weights, or private personal data.
 
 ## How to Run
 

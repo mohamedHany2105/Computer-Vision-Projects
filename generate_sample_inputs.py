@@ -27,6 +27,20 @@ def make_lane_road():
     cv2.imwrite(os.path.join(OUT_DIR, "02_lane_road.png"), img)
 
 
+def make_document_scanner_sample():
+    img = np.full((520, 720, 3), (74, 82, 95), dtype=np.uint8)
+    document = np.array([[145, 72], [570, 130], [525, 470], [105, 410]], np.int32)
+    cv2.fillPoly(img, [document], (248, 248, 244))
+    cv2.polylines(img, [document], True, (20, 20, 20), 3)
+    cv2.putText(img, "CSE381 PORTFOLIO", (180, 155), cv2.FONT_HERSHEY_SIMPLEX, 0.75, (30, 30, 30), 2)
+    cv2.line(img, (185, 190), (500, 220), (90, 90, 90), 2)
+    cv2.line(img, (180, 225), (485, 255), (90, 90, 90), 2)
+    cv2.line(img, (175, 260), (475, 290), (90, 90, 90), 2)
+    for y in range(300, 390, 30):
+        cv2.line(img, (170, y), (455, y + 18), (110, 110, 110), 2)
+    cv2.imwrite(os.path.join(OUT_DIR, "01_document_id_scan.png"), img)
+
+
 def make_panorama_pair():
     canvas = np.full((320, 720, 3), (220, 200, 175), dtype=np.uint8)
     # Horizon / desert ground
@@ -144,6 +158,7 @@ def make_tier3_samples():
 
 
 if __name__ == "__main__":
+    make_document_scanner_sample()
     make_lane_road()
     make_panorama_pair()
     make_egyptian_coins()
