@@ -1,15 +1,16 @@
-# id and document reader 
-take photo and detect edges and corners 
-![demo](demo.gif) 
-## Result 
+# Document and ID Scanner
+
+Detects the page boundary in a photo and rectifies the document with a perspective transform.
+
+## Result
+
+![demo](demo.gif)
 ![alt text](image.png)
-## How to run 
 
-  
-## What I learned 
-- read images
-- detect edges and corners 
-  
-## Built with 
+## What I Learned
+
+Finding a document's edges and corners turns a skewed photograph into a clean, top-down scan. Visualizing the detected boundary makes it easier to see how corner accuracy affects the final rectification.
+
+## Built With
+
 Python · OpenCV · NumPy — CSE381 Computer Vision, MSA University
-

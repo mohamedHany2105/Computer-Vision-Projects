@@ -56,7 +56,6 @@ All 13 portfolio notebooks contain runnable pipelines spanning homography docume
 | 09 — ID rectifier | Perspective correction + CLAHE enhancement |
 | 13 — Leaf classifier | Train/validation/test CNN evaluation |
 | 14 — Arabic OCR | Character classifier test metrics |
-| 15 — Deepfake detector | Binary real/fake frame classifier |
 | 16 — Vehicle counter | MOG2 vehicle count and class estimates |
 | 18 — Medical screening | Sensitivity, specificity, and test accuracy |
 
@@ -64,16 +63,6 @@ All 13 portfolio notebooks contain runnable pipelines spanning homography docume
 
 - Synthetic verification images are included under `sample_inputs/`; no personal or medical data is required.
 - Do not commit API keys, passwords, datasets, model weights, or private personal data.
-
-## How to Run
-
-```bash
-git clone https://github.com/mohamedHany2105/Computer-Vision-Projects.git
-cd Computer-Vision-Projects
-pip install -r requirements.txt
-python generate_sample_inputs.py
-jupyter notebook
-```
 
 ## What I Learned
 
