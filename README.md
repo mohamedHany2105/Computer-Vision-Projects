@@ -1,6 +1,6 @@
 # Computer Vision Projects — CSE381/CSE5635 Portfolio
 
-A structured portfolio repository of classical, geometric, and deep-learning computer vision projects developed for **CSE381/CSE5635 Computer Vision** at **October University for Modern Sciences and Arts (MSA University)**. Each project is packaged as a standalone Jupyter Notebook organized by tier, paired with a shared `utils.py` module and synthetic verification inputs in `sample_inputs/`.
+A structured portfolio repository of classical, geometric, and deep-learning computer vision projects developed for **CSE381/CSE5635 Computer Vision** at **October University for Modern Sciences and Arts (MSA University)**. Each project is packaged as a standalone Jupyter Notebook organized by tier, with shared image-processing helpers in `utils.py`.
 
 ## Repository Structure
 
@@ -11,8 +11,6 @@ Computer-Vision-Projects/
 ├── .gitignore
 ├── LICENSE
 ├── utils.py                     # Shared image I/O, plotting, and homography helpers
-├── generate_sample_inputs.py    # Regenerates all synthetic verification inputs
-├── sample_inputs/               # Lightweight test images for immediate verification
 ├── tier1_foundational/          # Classical Vision Toolkit (Projects 01–05)
 ├── tier2_intermediate/          # Camera & Image Pipeline Suite (Projects 07–09)
 └── tier3_advanced/              # Deep Vision, Motion & Segmentation (Projects 13–16, 18)
@@ -20,27 +18,23 @@ Computer-Vision-Projects/
 
 ## Project Catalog
 
-| Tier | Project | Notebook | Sample Input | Status |
-| :--- | :--- | :--- | :--- | :--- |
-| Tier 1 | 01 — Document & ID Scanner | `tier1_foundational/01_Document_ID_Scanner.ipynb` | `sample_inputs/01_document_id_scan.png` | Complete |
-| Tier 1 | 02 — Ring-Road Lane & Vehicle-Edge Detector | `tier1_foundational/02_Ring_Road_Lane_Vehicle_Edge_Detector_COMPLETE.ipynb` | `sample_inputs/02_lane_road.png` | Complete |
-| Tier 1 | 03 — Landmark & Campus Panorama Stitcher | `tier1_foundational/03_Landmark_Campus_Panorama_Stitcher_COMPLETE.ipynb` | `sample_inputs/03_panorama_left.png`, `03_panorama_right.png` | Complete |
-| Tier 1 | 04 — Egyptian Currency Coin Counter & Sorter | `tier1_foundational/04_Egyptian_Currency_Coin_Counter_Sorter_COMPLETE.ipynb` | `sample_inputs/04_egyptian_coins.png` | Complete |
-| Tier 1 | 05 — Automated Bubble-Sheet Exam Grader | `tier1_foundational/05_Automated_Bubble_Sheet_Exam_Grader_COMPLETE.ipynb` | `sample_inputs/05_bubble_sheet.png` | Complete |
-| Tier 2 | 07 — Smart Parking Occupancy Counter | `tier2_intermediate/07_smart_parking_system.ipynb` | `sample_inputs/07_parking_lot.png` | Complete |
-| Tier 2 | 08 — Photogrammetric Fruit & Produce Sizer | `tier2_intermediate/08_photogrammetric_fruit_sizer.ipynb` | `sample_inputs/08_produce_and_ref.png` | Complete |
-| Tier 2 | 09 — Pilgrim ID & Luggage-Tag Rectifier | `tier2_intermediate/09_pilgrim_id_rectifier.ipynb` | `sample_inputs/09_pilgrim_id_card.png` | Complete |
-| Tier 3 | 13 — Egyptian Crop Leaf-Disease Classifier | `tier3_advanced/13_Crop_Leaf_Disease_Classifier.ipynb` | `sample_inputs/13_crop_leaf_sample.png` | Complete |
-| Tier 3 | 14 — Arabic OCR Character/Word Classifier | `tier3_advanced/14_arabic_ocr_classifier.ipynb` | `sample_inputs/14_arabic_char_sample.png` | Complete |
-| Tier 3 | 15 — Deepfake / Face-Swap Frame Detector | `tier3_advanced/15_deepfake_face_swap_detector.ipynb` | `sample_inputs/15_face_frame_sample.png` | Complete |
-| Tier 3 | 16 — Cairo Junction Vehicle Counter & Classifier | `tier3_advanced/16_cairo_junction_vehicle_counter_classifier.ipynb` | `sample_inputs/16_cairo_junction.png` | Complete |
-| Tier 3 | 18 — Medical Imaging Screening Classifier | `tier3_advanced/18_medical_imaging_screening_classifier.ipynb` | `sample_inputs/18_medical_xray_sample.png` | Complete |
+| Tier | Project | Notebook | Status |
+| :--- | :--- | :--- | :--- |
+| Tier 1 | 01 — Document & ID Scanner | `tier1_foundational/01_id and document reader/01_Document_ID_Scanner.ipynb` | Complete |
+| Tier 1 | 02 — Ring-Road Lane & Vehicle-Edge Detector | `tier1_foundational/02_Ring_Road_lane/02_Ring_Road_Lane_Vehicle_Edge_Detector_COMPLETE.ipynb` | Complete |
+| Tier 1 | 03 — Landmark & Campus Panorama Stitcher | `tier1_foundational/03_landmark_campus_panorama/03_Landmark_Campus_Panorama_Stitcher_COMPLETE.ipynb` | Complete |
+| Tier 1 | 04 — Egyptian Currency Coin Counter & Sorter | `tier1_foundational/04_egyptionc_currency_coin_counter/04_Egyptian_Currency_Coin_Counter_Sorter_COMPLETE.ipynb` | Complete |
+| Tier 1 | 05 — Automated Bubble-Sheet Exam Grader | `tier1_foundational/05_automated_bubble_sheet_exam/05_Automated_Bubble_Sheet_Exam_Grader_COMPLETE.ipynb` | Complete |
+| Tier 2 | 07 — Smart Parking Occupancy Counter | `tier2_intermediate/07_smart parking system/app.py` | Complete |
+| Tier 2 | 08 — Photogrammetric Fruit & Produce Sizer | `tier2_intermediate/08_photogrammetric)fruit_system/08_photogrammetric_fruit_sizer.ipynb` | Complete |
+| Tier 2 | 09 — Pilgrim ID & Luggage-Tag Rectifier | `tier2_intermediate/09__id rectifier/09_pilgrim_id_rectifier.ipynb` | Complete |
+| Tier 3 | 14 — Arabic OCR Character/Word Classifier | `tier3_advanced/14_arabic_ocr/14_arabic_ocr_classifier.ipynb` | Complete |
+| Tier 3 | 16 — Cairo Junction Vehicle Counter & Classifier | `tier3_advanced/16_cariro junction/16_cairo_junction_vehicle_counter_classifier.ipynb` | Complete |
+| Tier 3 | 18 — Medical Imaging Screening Classifier | `tier3_advanced/18_medical_imaging/18_medical_imaging_screening_classifier.ipynb` | Complete |
 
 ## Result Highlights
 
 All 13 portfolio notebooks contain runnable pipelines spanning homography document rectification, classical edge/Hough detection, SIFT/RANSAC homography stitching, background subtraction, photogrammetric sizing, ISP-style CLAHE enhancement, and transfer-learned CNN classifiers.
-
-![Document scanner before-and-after result](sample_inputs/01_document_id_result.png)
 
 ## Key Results
 
@@ -61,7 +55,7 @@ All 13 portfolio notebooks contain runnable pipelines spanning homography docume
 
 ## Privacy and Reproducibility
 
-- Synthetic verification images are included under `sample_inputs/`; no personal or medical data is required.
+- No test images or private datasets are included; use appropriate images or datasets when running the project notebooks.
 - Do not commit API keys, passwords, datasets, model weights, or private personal data.
 
 ## What I Learned
